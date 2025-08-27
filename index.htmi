@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Roblox (จำลอง)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">ROBLOX</div>
+        <nav>
+            <a href="#">เกม</a>
+            <a href="#">แคตตาล็อก</a>
+            <a href="#">เกี่ยวกับ</a>
+            <a href="#">สมัครสมาชิก</a>
+            <a href="#">เข้าสู่ระบบ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>จินตนาการไปได้ทุกที่</h1>
+            <p>เข้าร่วม Roblox และเริ่มการผจญภัยของคุณ!</p>
+            <a class="btn" href="#">ลงทะเบียนฟรี</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Roblox Corporation (จำลอง)</p>
+    </footer>
+</body>
+</html>
